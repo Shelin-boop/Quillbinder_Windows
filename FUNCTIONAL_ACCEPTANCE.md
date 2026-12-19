@@ -1,4 +1,5 @@
 # Windows functional acceptance inventory — 0.108.0
+> The current target is [Linux 0.109.1 RC10](WINDOWS_RC10.md). The RC9 inventory below records the starting point. Story Arc is required and its native acceptance is pending.
 
 Source: owner-supplied "QB Functions.odt", received 2026-12-17, a Claude-generated inventory and RC9 handover. This is a starting checklist, not proof that any function works. The exact Linux master revision for the target release remains authoritative (PROJECT.md). Reconcile this inventory against it before approving a release. Windows development is independent; do not run Linux or Android build pipelines.
 

@@ -412,7 +412,7 @@ target_compile_definitions(qb_fuzz_tests PRIVATE QB_TEST_SOURCE_DIR="${CMAKE_CUR
 # lead out, the socket folder, Scrivener's lock before every write, the name of this computer
 # (xvfb-run -a ./qb_audit1_tests /tmp/shots; QB_RELEASE_BINARY=<files> searches a release build for
 # test switches).
-add_executable(qb_audit1_tests audit1_tests.cpp ${CMAKE_SOURCE_DIR}/plugins/importers/word97/Cfb.cpp ${QB_RESOURCES_OBJECTS})
+add_executable(qb_audit1_tests audit1_tests.cpp release_switches.cpp ${CMAKE_SOURCE_DIR}/plugins/importers/word97/Cfb.cpp ${QB_RESOURCES_OBJECTS})
 target_link_libraries(qb_audit1_tests PRIVATE qbui Qt6::Test)
 target_include_directories(qb_audit1_tests PRIVATE ${CMAKE_SOURCE_DIR}/plugins/importers/word97)
 target_compile_definitions(qb_audit1_tests PRIVATE QB_TEST_SOURCE_DIR="${CMAKE_CURRENT_SOURCE_DIR}"
@@ -786,6 +786,23 @@ target_compile_definitions(qb_v0106a_tests PRIVATE QB_TEST_SOURCE_DIR="${CMAKE_C
 # (364 to 366) (xvfb-run -a ./qb_v0108a_tests /tmp/shots)
 add_executable(qb_v0108a_tests v0108a_tests.cpp ${QB_RESOURCES_OBJECTS} ${CMAKE_SOURCE_DIR}/translations/translations.qrc)
 target_link_libraries(qb_v0108a_tests PRIVATE qbui Qt6::Test)
+# The fixes of the audit of 2026-12-18 at the level of functions (374 to 381, 390, 391) (xvfb-run -a ./qb_v0108b_tests /tmp/shots)
+add_executable(qb_v0108b_tests v0108b_tests.cpp ${QB_RESOURCES_OBJECTS} ${CMAKE_SOURCE_DIR}/translations/translations.qrc)
+target_link_libraries(qb_v0108b_tests PRIVATE qbui Qt6::Test)
+# 0.109.1: the quick search keeps its text and drops its findings down again (363), Read Aloud's volume with its limiter (408)
+# (xvfb-run -a ./qb_v0109a_tests /tmp/shots)
+add_executable(qb_v0109a_tests v0109a_tests.cpp ${QB_RESOURCES_OBJECTS} ${CMAKE_SOURCE_DIR}/translations/translations.qrc)
+target_link_libraries(qb_v0109a_tests PRIVATE qbui Qt6::Test)
+# 0.108.0 (items 360, 361): the Story Arc Analyzer, its analysis and its window on a real project; installs
+# <build>/addons-dist/tool-story-arc.qbpkg (xvfb-run -a ./qb_storyarc_tests /tmp/shots)
+add_executable(qb_storyarc_tests storyarc_tests.cpp ${QB_RESOURCES_OBJECTS} ${CMAKE_SOURCE_DIR}/translations/translations.qrc
+  ${CMAKE_SOURCE_DIR}/plugins/tools/story-arc/Analysis.cpp ${CMAKE_SOURCE_DIR}/plugins/tools/story-arc/ArcData.cpp)
+target_include_directories(qb_storyarc_tests PRIVATE ${CMAKE_SOURCE_DIR}/plugins/tools)
+target_link_libraries(qb_storyarc_tests PRIVATE qbui Qt6::Test)
+target_compile_definitions(qb_storyarc_tests PRIVATE QB_TEST_BUILD_DIR="${CMAKE_BINARY_DIR}")
+if(TARGET qb-story-arc)
+  add_dependencies(qb_storyarc_tests qb-story-arc)
+endif()
 # 0.106.2 (rc8): the quick search's keys (259), Place This Toolbar's line (261), the Co-Op color button (262), the name plate (263), the
 # free colors (264), the window as left (265), the binder with a toolbar at its side (266), the system's formats (267), the third toolbar
 # row (268), a join's follow (270), the server check (280) (xvfb-run -a ./qb_v0106b_tests /tmp/shots)

@@ -220,8 +220,10 @@ FirstStartDialog::FirstStartDialog(QWidget *parent, bool again) : QDialog(parent
         m_updates->setObjectName(QStringLiteral("firstUpdates"));
         m_updates->setChecked(true);
         uv->addWidget(m_updates);
+        // 0.109.0 (the audit of 2026-12-18, item 390): as the manual says, the server sees the computer's internet address
         auto *note = new QLabel(tr("%1 fetches one small file, at most once a day, and tells you when a newer version of the "
-                                   "program or of an installed add-on is there. Nothing about you is sent. You can switch this "
+                                   "program or of an installed add-on is there. Nothing about you is sent; as with every "
+                                   "connection, the server (GitHub) sees your computer's internet address. You can switch this "
                                    "off or on at any time with Help > Add-ons and Updates > Check for Updates at Startup.")
                                     .arg(QLatin1String(QB_APP_NAME)),
                                 upd);
@@ -235,8 +237,8 @@ FirstStartDialog::FirstStartDialog(QWidget *parent, bool again) : QDialog(parent
     if (portable) {
         m_setup = new PortableSetup(body);
         v->addWidget(m_setup);
-        v->addStretch(1);
     }
+    v->addStretch(1);
 
     auto *bb = new QDialogButtonBox(again ? QDialogButtonBox::Ok | QDialogButtonBox::Cancel : QDialogButtonBox::Ok, this);
     outer->addWidget(bb);
@@ -249,7 +251,8 @@ FirstStartDialog::FirstStartDialog(QWidget *parent, bool again) : QDialog(parent
         const int room = screen ? screen->availableGeometry().height() - 80 : 900;
         resize(760, qMin(want, qMax(400, room)));
     } else {
-        resize(620, sizeHint().height());
+        outer->activate();
+        resize(620, outer->hasHeightForWidth() ? outer->totalHeightForWidth(620) : sizeHint().height());
     }
 }
 

@@ -4890,6 +4890,14 @@ Sollen diese mit übernommen werden? Übernehmen Sie sie nur, wenn Sie die Datei
         <source>the recording&apos;s header could not be written</source>
         <translation>der Kopf der Aufnahme konnte nicht geschrieben werden</translation>
     </message>
+    <message>
+        <source>The import was cancelled: what was imported before stays, the rest was not imported.</source>
+        <translation>Der Import wurde abgebrochen: Was vorher importiert wurde, bleibt; der Rest wurde nicht importiert.</translation>
+    </message>
+    <message>
+        <source>This project folder is a copy of %1, made outside the program: both had the same backup ID, so their backups would have replaced each other&apos;s. This copy now has an ID of its own (#%2); its backups are kept apart from now on.</source>
+        <translation>Dieser Projektordner ist eine Kopie von %1, außerhalb des Programms angelegt: Beide hatten dieselbe Sicherungs-ID, sodass ihre Sicherungen einander ersetzt hätten. Diese Kopie hat jetzt eine eigene ID (#%2); ihre Sicherungen werden von nun an getrennt aufbewahrt.</translation>
+    </message>
 </context>
 <context>
     <name>RegionPicker</name>
@@ -6412,6 +6420,10 @@ Hilfe &gt; Erweiterungen und Updates &gt; Erweiterungsverwaltung &gt; Teile repa
         <source>The parts of the program are in order. A part that was installed again is used after a restart.</source>
         <translation>Die Teile des Programms sind in Ordnung. Ein neu installierter Teil wird nach einem Neustart benutzt.</translation>
     </message>
+    <message>
+        <source>&lt;b&gt;Built-in parts&lt;/b&gt; — untick to switch one off; a part cannot be removed</source>
+        <translation>&lt;b&gt;Eingebaute Teile&lt;/b&gt; — Haken entfernen, um einen auszuschalten; ein Teil kann nicht entfernt werden</translation>
+    </message>
 </context>
 <context>
     <name>qb::AiDownloads</name>
@@ -7453,6 +7465,14 @@ Sie lassen sich nicht erneut herunterladen, wenn Sie sie selbst angelegt haben.<
     <message>
         <source>Command</source>
         <translation>Befehl</translation>
+    </message>
+    <message>
+        <source>Find “%1” in the settings    File &gt; Options</source>
+        <translation>„%1“ in den Einstellungen suchen    Datei &gt; Einstellungen</translation>
+    </message>
+    <message>
+        <source>Opens File &gt; Options with its search for these words</source>
+        <translation>Öffnet Datei &gt; Einstellungen mit der Suche nach diesen Wörtern</translation>
     </message>
 </context>
 <context>
@@ -8999,6 +9019,17 @@ Seiten (250 Wörter): %5</translation>
         <source>Find in the copyholder</source>
         <translation>Im Manuskripthalter suchen</translation>
     </message>
+    <message numerus="yes">
+        <source>Putting %n document(s) together as one text (%1 words)...</source>
+        <translation>
+            <numerusform>%n Dokument wird zu einem Text zusammengesetzt (%1 Wörter)...</numerusform>
+            <numerusform>%n Dokumente werden zu einem Text zusammengesetzt (%1 Wörter)...</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Combined Text</source>
+        <translation>Gesamttext</translation>
+    </message>
 </context>
 <context>
     <name>qb::EncryptionPage</name>
@@ -9504,6 +9535,10 @@ In die Ordner von Windows und in die Registrierung wird nichts geschrieben, auß
     <message>
         <source>A language you choose here is used from the next start of the program.</source>
         <translation>Eine Sprache, die Sie hier wählen, gilt ab dem nächsten Start des Programms.</translation>
+    </message>
+    <message>
+        <source>%1 fetches one small file, at most once a day, and tells you when a newer version of the program or of an installed add-on is there. Nothing about you is sent; as with every connection, the server (GitHub) sees your computer&apos;s internet address. You can switch this off or on at any time with Help &gt; Add-ons and Updates &gt; Check for Updates at Startup.</source>
+        <translation>%1 ruft höchstens einmal am Tag eine kleine Datei ab und sagt Ihnen Bescheid, wenn es eine neuere Version des Programms oder einer installierten Erweiterung gibt. Über Sie wird nichts gesendet; wie bei jeder Verbindung sieht der Server (GitHub) die Internetadresse Ihres Computers. Sie können das jederzeit mit Hilfe &gt; Erweiterungen und Updates &gt; Beim Start nach Updates suchen aus- oder einschalten.</translation>
     </message>
 </context>
 <context>
@@ -15998,6 +16033,22 @@ Schriften können hier mit Format &gt; Schrift &gt; Schriftdateien installieren 
         <source>Edit...</source>
         <translation>Bearbeiten...</translation>
     </message>
+    <message>
+        <source>Importing %1 (%2 of %3)...</source>
+        <translation>%1 wird importiert (%2 von %3)...</translation>
+    </message>
+    <message>
+        <source>Importing %1...</source>
+        <translation>%1 wird importiert...</translation>
+    </message>
+    <message>
+        <source>New Text</source>
+        <translation>Neuer Text</translation>
+    </message>
+    <message>
+        <source>Look once a day, at the program&apos;s start, whether a newer version of the program or of an installed add-on exists. Nothing about you is sent; the server sees your computer&apos;s internet address, as with every connection. Off: the program contacts nothing.</source>
+        <translation>Einmal am Tag beim Programmstart nachsehen, ob es eine neuere Version des Programms oder einer installierten Erweiterung gibt. Über Sie wird nichts gesendet; der Server sieht, wie bei jeder Verbindung, die Internetadresse Ihres Computers. Aus: Das Programm nimmt keinerlei Verbindung auf.</translation>
+    </message>
 </context>
 <context>
     <name>qb::ManageIconsDialog</name>
@@ -20216,6 +20267,30 @@ Ihre zuletzt verwendeten Projekte, eigene Designs, Layouts, Symbolleisten und Ta
         <source>A model that is not used is unloaded after this time. Before a model loads, when more than half of the memory it needs (the computer&apos;s memory or a graphics card&apos;s) is in use, the model unused longest is unloaded first; when the new model would still bring that memory over 80 %, it is not loaded, and the message line under the inspector says why. When the system reports a shortage of memory, idle models are unloaded at once.</source>
         <translation>Ein nicht benutztes Modell wird nach dieser Zeit entladen. Bevor ein Modell geladen wird, wird das am längsten ungenutzte Modell zuerst entladen, wenn mehr als die Hälfte des Speichers, den es braucht (Arbeitsspeicher des Computers oder einer Grafikkarte), belegt ist; würde das neue Modell diesen Speicher dann noch immer über 80 % bringen, wird es nicht geladen, und die Meldungszeile unter dem Inspektor nennt den Grund. Meldet das System Speichermangel, werden ungenutzte Modelle sofort entladen.</translation>
     </message>
+    <message>
+        <source>No setting holds these words.</source>
+        <translation>Keine Einstellung enthält diese Wörter.</translation>
+    </message>
+    <message>
+        <source>Find a setting (for example: backup folder)</source>
+        <translation>Eine Einstellung finden (zum Beispiel: Sicherungsordner)</translation>
+    </message>
+    <message>
+        <source>Find a setting</source>
+        <translation>Eine Einstellung finden</translation>
+    </message>
+    <message>
+        <source>The language of menus, windows and messages, of the manual, the quick start guide and the welcome project; it changes at the next start of the program.</source>
+        <translation>Die Sprache der Menüs, Fenster und Meldungen, des Handbuchs, der Kurzanleitung und des Willkommensprojekts; sie wechselt beim nächsten Start des Programms.</translation>
+    </message>
+    <message>
+        <source>%1, no dictionary on this computer</source>
+        <translation>%1, kein Wörterbuch auf diesem Computer</translation>
+    </message>
+    <message>
+        <source>The dictionaries for English and German come from your system (for German, install the package hunspell-de-de).</source>
+        <translation>Die Wörterbücher für Englisch und Deutsch kommen von Ihrem System (für Deutsch installieren Sie das Paket hunspell-de-de).</translation>
+    </message>
 </context>
 <context>
     <name>qb::Outliner</name>
@@ -23800,6 +23875,34 @@ Strg+Klick zum Öffnen</translation>
         <source>&lt;b&gt;The program folder:&lt;/b&gt; %1. What is still in use goes a few seconds after the program has ended; the places above that stay remain in it.</source>
         <translation>&lt;b&gt;Der Programmordner:&lt;/b&gt; %1. Was noch in Gebrauch ist, wird einige Sekunden nach dem Beenden des Programms entfernt; die oben genannten Orte, die erhalten bleiben, bleiben darin.</translation>
     </message>
+    <message>
+        <source>&lt;b&gt;Your own files that go too:&lt;/b&gt; your personal dictionary (the words you added to the spelling check) and the compile formats you made. Save a copy of them first if you want to keep them:&lt;br&gt;%1</source>
+        <translation>&lt;b&gt;Ihre eigenen Dateien, die mit entfernt werden:&lt;/b&gt; Ihr persönliches Wörterbuch (die Wörter, die Sie der Rechtschreibprüfung hinzugefügt haben) und die Kompilierformate, die Sie angelegt haben. Sichern Sie zuerst eine Kopie davon, wenn Sie sie behalten möchten:&lt;br&gt;%1</translation>
+    </message>
+    <message>
+        <source>Save a Copy...</source>
+        <translation>Kopie sichern...</translation>
+    </message>
+    <message>
+        <source>Save a Copy Into</source>
+        <translation>Kopie sichern in</translation>
+    </message>
+    <message>
+        <source>Your files were copied into %1.</source>
+        <translation>Ihre Dateien wurden nach %1 kopiert.</translation>
+    </message>
+    <message>
+        <source>Your files could not all be copied into %1.</source>
+        <translation>Ihre Dateien konnten nicht alle nach %1 kopiert werden.</translation>
+    </message>
+    <message>
+        <source>%1 personal files %2</source>
+        <translation>%1 persönliche Dateien %2</translation>
+    </message>
+    <message>
+        <source>%1 personal files %2 (%3)</source>
+        <translation>%1 persönliche Dateien %2 (%3)</translation>
+    </message>
 </context>
 <context>
     <name>qb::UpdateChecker</name>
@@ -24058,6 +24161,14 @@ Es wird höchstens einmal am Tag eine kleine Datei abgerufen, und Sie erfahren, 
     <message>
         <source>You have delayed this four times. This is the last reminder: Delay now ends the reminders for this version. Help &gt; Add-ons and Updates &gt; Check for Updates Now still shows it.</source>
         <translation>Sie haben dies viermal verschoben. Das ist die letzte Erinnerung: „Später“ beendet jetzt die Erinnerungen an diese Version. Hilfe &gt; Erweiterungen und Updates &gt; Jetzt nach Updates suchen zeigt sie weiterhin.</translation>
+    </message>
+    <message>
+        <source>%1 looks for updates when it starts. Nothing about you is sent; as with every connection, the server (GitHub) sees your computer&apos;s internet address.
+
+It fetches one small file, at most once a day, and tells you when a newer version of the program or of an installed add-on is there. You can switch this off or on at any time with Help &gt; Add-ons and Updates &gt; Check for Updates at Startup.</source>
+        <translation>%1 sucht beim Start nach Updates. Über Sie wird nichts gesendet; wie bei jeder Verbindung sieht der Server (GitHub) die Internetadresse Ihres Computers.
+
+Es wird höchstens einmal am Tag eine kleine Datei abgerufen, und Sie erfahren, wenn es eine neuere Version des Programms oder einer installierten Erweiterung gibt. Sie können das jederzeit mit Hilfe &gt; Erweiterungen und Updates &gt; Beim Start nach Updates suchen aus- oder einschalten.</translation>
     </message>
 </context>
 <context>
@@ -24514,6 +24625,14 @@ Es wird höchstens einmal am Tag eine kleine Datei abgerufen, und Sie erfahren, 
     <message>
         <source>These parts are now part of the program and are switched on: %1. Help &gt; Add-ons and Updates &gt; Add-on Manager switches each of them off.</source>
         <translation>Diese Erweiterungen sind jetzt Teil des Programms und eingeschaltet: %1. Hilfe &gt; Erweiterungen und Updates &gt; Erweiterungsverwaltung schaltet jede davon aus.</translation>
+    </message>
+    <message>
+        <source>This add-on was made for Android; it does not work on this system.</source>
+        <translation>Diese Erweiterung wurde für Android erstellt; sie funktioniert auf diesem System nicht.</translation>
+    </message>
+    <message>
+        <source>This add-on was made for another system; it does not work on this one.</source>
+        <translation>Diese Erweiterung wurde für ein anderes System erstellt; sie funktioniert auf diesem nicht.</translation>
     </message>
 </context>
 <context>
@@ -27978,6 +28097,22 @@ Zustand: %3</translation>
         <source>Voice Paused</source>
         <translation>Stimme pausiert</translation>
     </message>
+    <message>
+        <source>Volume</source>
+        <translation>Lautstärke</translation>
+    </message>
+    <message>
+        <source>Read Aloud volume</source>
+        <translation>Lautstärke von Vorlesen</translation>
+    </message>
+    <message>
+        <source>%1 %</source>
+        <translation>%1 %</translation>
+    </message>
+    <message>
+        <source>Read Aloud volume: %1</source>
+        <translation>Lautstärke von Vorlesen: %1</translation>
+    </message>
 </context>
 <context>
     <name>qb::readaloud::ReadAloudPage</name>
@@ -29307,6 +29442,340 @@ Zustand: %3</translation>
     <message>
         <source>The test transcription ended without an answer: the file is damaged, or this computer cannot run it. The model is not used.</source>
         <translation>Die Test-Transkription endete ohne Antwort: Die Datei ist beschädigt, oder dieser Computer kann sie nicht ausführen. Das Modell wird nicht verwendet.</translation>
+    </message>
+</context>
+<context>
+    <name>StoryArcTool</name>
+    <message>
+        <source>Story Arc Analyzer</source>
+        <translation>Spannungsbogen-Analyse</translation>
+    </message>
+    <message>
+        <source>Story Arc Analyzer…</source>
+        <translation>Spannungsbogen-Analyse…</translation>
+    </message>
+    <message>
+        <source>The tension of the Draft, document by document, on this computer</source>
+        <translation>Die Spannung des Entwurfs, Dokument für Dokument, auf diesem Computer</translation>
+    </message>
+</context>
+<context>
+    <name>storyarc::ArcPlot</name>
+    <message>
+        <source>The Draft has no text yet.</source>
+        <translation>Der Entwurf hat noch keinen Text.</translation>
+    </message>
+    <message>
+        <source>Position in the manuscript by words</source>
+        <translation>Stelle im Manuskript nach Wörtern</translation>
+    </message>
+    <message>
+        <source>Order of the documents</source>
+        <translation>Reihenfolge der Dokumente</translation>
+    </message>
+    <message>
+        <source>Words: %1</source>
+        <translation>Wörter: %1</translation>
+    </message>
+</context>
+<context>
+    <name>storyarc::ArcWindow</name>
+    <message>
+        <source>Story Arc Analyzer: Draft</source>
+        <translation>Spannungsbogen-Analyse: Entwurf</translation>
+    </message>
+    <message>
+        <source>A: Rules</source>
+        <translation>A: Regeln</translation>
+    </message>
+    <message>
+        <source>B: Learns from your corrections</source>
+        <translation>B: Lernt aus Ihren Korrekturen</translation>
+    </message>
+    <message>
+        <source>Each document&apos;s own language</source>
+        <translation>Die eigene Sprache jedes Dokuments</translation>
+    </message>
+    <message>
+        <source>English</source>
+        <translation>Englisch</translation>
+    </message>
+    <message>
+        <source>German</source>
+        <translation>Deutsch</translation>
+    </message>
+    <message>
+        <source>No reference curve</source>
+        <translation>Keine Vergleichskurve</translation>
+    </message>
+    <message>
+        <source>By document</source>
+        <translation>Nach Dokumenten</translation>
+    </message>
+    <message>
+        <source>By words</source>
+        <translation>Nach Wörtern</translation>
+    </message>
+    <message>
+        <source>Analyze Draft</source>
+        <translation>Entwurf analysieren</translation>
+    </message>
+    <message>
+        <source>Zoom:</source>
+        <translation>Zoom:</translation>
+    </message>
+    <message>
+        <source>Zoom: at the left end the whole Draft; the mouse wheel over the graph zooms too, and the graph can be dragged</source>
+        <translation>Zoom: am linken Ende der ganze Entwurf; das Mausrad über der Grafik zoomt auch, und die Grafik lässt sich ziehen</translation>
+    </message>
+    <message>
+        <source>Refresh after edits</source>
+        <translation>Nach Änderungen neu messen</translation>
+    </message>
+    <message>
+        <source>Draft / document</source>
+        <translation>Entwurf / Dokument</translation>
+    </message>
+    <message>
+        <source>Role</source>
+        <translation>Rolle</translation>
+    </message>
+    <message>
+        <source>Tension</source>
+        <translation>Spannung</translation>
+    </message>
+    <message>
+        <source>Why</source>
+        <translation>Grund</translation>
+    </message>
+    <message>
+        <source>Words found</source>
+        <translation>Gefundene Wörter</translation>
+    </message>
+    <message>
+        <source>Reference</source>
+        <translation>Vergleich</translation>
+    </message>
+    <message>
+        <source>Correct…</source>
+        <translation>Korrigieren…</translation>
+    </message>
+    <message>
+        <source>Open Document</source>
+        <translation>Dokument öffnen</translation>
+    </message>
+    <message>
+        <source>Export CSV…</source>
+        <translation>CSV exportieren…</translation>
+    </message>
+    <message>
+        <source>Export PNG…</source>
+        <translation>PNG exportieren…</translation>
+    </message>
+    <message>
+        <source>Export the Analysis</source>
+        <translation>Analyse exportieren</translation>
+    </message>
+    <message>
+        <source>Export the Graph</source>
+        <translation>Grafik exportieren</translation>
+    </message>
+    <message>
+        <source>The picture could not be saved.</source>
+        <translation>Das Bild konnte nicht gespeichert werden.</translation>
+    </message>
+    <message>
+        <source>No project.</source>
+        <translation>Kein Projekt.</translation>
+    </message>
+    <message>
+        <source>Analyzing…</source>
+        <translation>Wird analysiert…</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n document(s)</source>
+        <translation>
+            <numerusform>%n Dokument</numerusform>
+            <numerusform>%n Dokumente</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n example(s) for B</source>
+        <translation>
+            <numerusform>%n Beispiel für B</numerusform>
+            <numerusform>%n Beispiele für B</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Draft only · %1 · %2 · the values are estimates; the reference curves are schematic.</source>
+        <translation>Nur der Entwurf · %1 · %2 · die Werte sind Schätzungen; die Vergleichskurven sind schematisch.</translation>
+    </message>
+    <message>
+        <source>Too little text (under 12 words).</source>
+        <translation>Zu wenig Text (unter 12 Wörtern).</translation>
+    </message>
+    <message>
+        <source>Few words of the lists.</source>
+        <translation>Wenige Wörter der Listen.</translation>
+    </message>
+    <message>
+        <source>Strongest: %1</source>
+        <translation>Am stärksten: %1</translation>
+    </message>
+    <message>
+        <source>; second choice: %1</source>
+        <translation>; zweite Wahl: %1</translation>
+    </message>
+    <message>
+        <source>; your examples count %1 %</source>
+        <translation>; Ihre Beispiele zählen zu %1 %</translation>
+    </message>
+    <message>
+        <source>; corrected by you</source>
+        <translation>; von Ihnen korrigiert</translation>
+    </message>
+    <message>
+        <source>; role unclear</source>
+        <translation>; Rolle unklar</translation>
+    </message>
+    <message>
+        <source>peak %1</source>
+        <translation>Höchstwert %1</translation>
+    </message>
+    <message>
+        <source>Corrections need Quillbinder with tool interface 1.5 or later.</source>
+        <translation>Korrekturen brauchen Quillbinder mit der Werkzeug-Schnittstelle 1.5 oder später.</translation>
+    </message>
+    <message>
+        <source>Correct the Analysis</source>
+        <translation>Analyse korrigieren</translation>
+    </message>
+    <message>
+        <source>Use as an example for B</source>
+        <translation>Als Beispiel für B verwenden</translation>
+    </message>
+    <message>
+        <source>Role:</source>
+        <translation>Rolle:</translation>
+    </message>
+    <message>
+        <source>Tension:</source>
+        <translation>Spannung:</translation>
+    </message>
+</context>
+<context>
+    <name>storyarc::Names</name>
+    <message>
+        <source>Introduction</source>
+        <translation>Einleitung</translation>
+    </message>
+    <message>
+        <source>Exposition / Worldbuilding</source>
+        <translation>Exposition / Weltenbau</translation>
+    </message>
+    <message>
+        <source>Character development</source>
+        <translation>Figurenentwicklung</translation>
+    </message>
+    <message>
+        <source>Build-up</source>
+        <translation>Steigerung</translation>
+    </message>
+    <message>
+        <source>Conflict</source>
+        <translation>Konflikt</translation>
+    </message>
+    <message>
+        <source>Turning point</source>
+        <translation>Wendepunkt</translation>
+    </message>
+    <message>
+        <source>Climax</source>
+        <translation>Höhepunkt</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>Auflösung</translation>
+    </message>
+    <message>
+        <source>Denouement</source>
+        <translation>Ausklang</translation>
+    </message>
+    <message>
+        <source>Transition</source>
+        <translation>Übergang</translation>
+    </message>
+    <message>
+        <source>Reflection</source>
+        <translation>Reflexion</translation>
+    </message>
+    <message>
+        <source>Uncertain</source>
+        <translation>Unklar</translation>
+    </message>
+    <message>
+        <source>Suspense</source>
+        <translation>Suspense</translation>
+    </message>
+    <message>
+        <source>Action</source>
+        <translation>Action</translation>
+    </message>
+    <message>
+        <source>Emotion</source>
+        <translation>Gefühl</translation>
+    </message>
+    <message>
+        <source>Explanation</source>
+        <translation>Erklärung</translation>
+    </message>
+    <message>
+        <source>Description</source>
+        <translation>Beschreibung</translation>
+    </message>
+    <message>
+        <source>Pace</source>
+        <translation>Tempo</translation>
+    </message>
+    <message>
+        <source>Dialogue</source>
+        <translation>Dialog</translation>
+    </message>
+    <message>
+        <source>Surprise</source>
+        <translation>Überraschung</translation>
+    </message>
+    <message>
+        <source>Freytag</source>
+        <translation>Freytag</translation>
+    </message>
+    <message>
+        <source>Three-act</source>
+        <translation>Drei Akte</translation>
+    </message>
+    <message>
+        <source>Hero&apos;s journey</source>
+        <translation>Heldenreise</translation>
+    </message>
+    <message>
+        <source>Fichtean curve</source>
+        <translation>Fichte-Kurve</translation>
+    </message>
+    <message>
+        <source>Kishotenketsu</source>
+        <translation>Kishōtenketsu</translation>
+    </message>
+    <message>
+        <source>Beat sheet</source>
+        <translation>Beat Sheet</translation>
+    </message>
+    <message>
+        <source>Episodic</source>
+        <translation>Episodisch</translation>
+    </message>
+    <message>
+        <source>Escalation</source>
+        <translation>Eskalation</translation>
     </message>
 </context>
 </TS>
